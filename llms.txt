@@ -12,15 +12,15 @@ Nero Charge is een Belgisch bedrijf dat powerbanks verhuurt via gedeelde Nero-la
 - Beschikbaar in België
 
 ## Stationmodellen
-- Indoor station met 24 slots: vrijstaand, voor binnenlocaties zoals hotellobby's, grote zalen en evenementen. Zie https://nerocharge.be/concertzaal.html
+- Indoor station met 24 slots: vrijstaand, voor binnenlocaties zoals hotellobby's, grote zalen en evenementen. Zie https://nerocharge.be/concertzaal
 - 8 slots met scherm: compact station voor drukbezochte bars en restaurants
 - 8 slots zonder scherm: compact station voor bars, toonbanken en kleinere ruimtes
-- Outdoor station met 24 slots: voor buitenlocaties zoals terrassen, festivals en evenementen. Zie https://nerocharge.be/festival.html
+- Outdoor station met 24 slots: voor buitenlocaties zoals terrassen, festivals en evenementen. Zie https://nerocharge.be/festival
 
 ## Locaties
 Nero Charge is actief op de volgende locaties (lijst bevat niet alle actieve locaties):
 
-Overzicht van alle stations in Antwerpen: https://nerocharge.be/powerbank-huren-antwerpen.html
+Overzicht van alle stations in Antwerpen: https://nerocharge.be/powerbank-huren-antwerpen
 
 - **Antwerpen (stad)**: Berlin Antwerp (Kleine Markt 1), Tabanco (Scheldestraat 36), Cantine Antwerp (Scheldestraat 77), Bar Zorro (Hendrik Conscienceplein 5), Cordobar (Volkstraat 25), Fidele (Wapenstraat 18), Bar Du Port (Napoleonkaai 53), Barbossa (Sint-Jorispoort 1), Boeckenberg sportcentrum (Grensstraat 9), Revista (Karel Rogierstraat 47), Zero Latency VR Antwerpen (Riemstraat 45), A-Stay Hotel (Pelikaanstraat 86), Via Antwerp (Plantin en Moretuslei 136), Theater Elckerlyck (Frankrijklei 85/87), Little Thai By Sanito (Bolivarplaats 2), Den Echo (Grote Markt 42), Den Tros (Napoleonkaai 55), Leienpaleis (Maria-Henriëttalei 1), El Citadel (Verlengde Schanslaan), Vitrine (Marnixplaats 14), Cafe Zurich (Verlatstraat 2), Brasserie Shilling (Graaf van Egmontstraat 60), Bar Brut (Catharina Pepijnstraat 3), Cafe den Engel (Grote Markt 3), Grand Café Horta (Hopland 2), T'chauffeureke (Sint-Jansvliet 4), Zaal Athena (Franklin Rooseveltplaats 11), Club Capital (Rubenslei 37), Bonaparte (Grote Markt 21), Pixels on stage (Corneel Franckstraat 25, Deurne), Bowlingplanet (Slijkweg 5, Antwerpen)
 - **Antwerpen (omgeving)**: Hof van Reyen (Oudebaan 37–39, Boechout), Ternesse Golf (Uilenbaan 15, Wommelgem), Bowlingstones Wemmel (Steenweg op Brussel 397, Wemmel), Fenikshof (Abdijstraat 20, Grimbergen), Dragons Hockey (Sportendreef 1, Brasschaat)
@@ -35,18 +35,18 @@ Overzicht van alle stations in Antwerpen: https://nerocharge.be/powerbank-huren-
 - Festivals, evenementen en beurzen
 - Concertzalen, theaters en andere grote binnenlocaties
 - Recreatie: bowling, VR-arena's, hockey en vrijetijdsvoorzieningen
-- Hotels: zie https://nerocharge.be/hotel.html
-- Sportclubs en sportcentra: zie https://nerocharge.be/sportclub.html
-- Kantoren (vaste maandprijs of betaling per gebruik): zie https://nerocharge.be/kantoor.html
+- Hotels: zie https://nerocharge.be/hotel
+- Sportclubs en sportcentra: zie https://nerocharge.be/sportclub
+- Kantoren (vaste maandprijs of betaling per gebruik): zie https://nerocharge.be/kantoor
 
 ## Voor locaties (partners)
-Horeca-uitbaters, strandclubs, evenementenlocaties en andere locaties kunnen Nero Charge gratis laten plaatsen. Er is geen aankoopprijs en geen installatiekost voor de locatie; de gast die een powerbank huurt, betaalt voor het gebruik. Aanvragen kan via https://nerocharge.be/partner.html
+Horeca-uitbaters, strandclubs, evenementenlocaties en andere locaties kunnen Nero Charge gratis laten plaatsen. Er is geen aankoopprijs en geen installatiekost voor de locatie; de gast die een powerbank huurt, betaalt voor het gebruik. Aanvragen kan via https://nerocharge.be/partner
 
 ## Contact
 - Website: https://nerocharge.be
 - Telefoon: +32 468 06 02 76
 - E-mail: nerocharge@outlook.com
-- Algemene voorwaarden: https://nerocharge.be/algemene-voorwaarden.html
+- Algemene voorwaarden: https://nerocharge.be/algemene-voorwaarden
 
 ## Veelgestelde vragen
 - **Hoe werkt het?** Tap je bankkaart of gsm op het station, neem een powerbank, laad je telefoon op en lever de powerbank in bij eender welk Nero-station.
