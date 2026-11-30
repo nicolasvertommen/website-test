@@ -2,6 +2,22 @@
   const GA_ID = 'G-M1K8YC77KC';
   const KEY = 'nero_analytics';
 
+  // Umami: cookieless bezoekersteller, draait voor iedereen.
+  // Waarden uit Umami Cloud (EU-regio), website "Nero Charge".
+  const UMAMI_SRC = 'https://cloud.umami.is/script.js';
+  const UMAMI_WEBSITE_ID = '83cbf3d3-8dfa-4e02-998c-ac8d420b07f0';
+
+  function loadUmami() {
+    if (document.querySelector('script[data-website-id]')) return;
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = UMAMI_SRC;
+    s.setAttribute('data-website-id', UMAMI_WEBSITE_ID);
+    // Alleen tellen op het echte domein, niet op Netlify-previews of lokaal.
+    s.setAttribute('data-domains', 'nerocharge.be,www.nerocharge.be');
+    document.head.appendChild(s);
+  }
+
   function loadGoogleAnalytics() {
     if (window.gtag) return;
     const s = document.createElement('script');
@@ -14,7 +30,11 @@
     window.gtag('config', GA_ID);
   }
 
+  // Stuurt elk event naar Umami (altijd) en naar GA (alleen na akkoord).
   function track(name, params) {
+    if (window.umami && typeof window.umami.track === 'function') {
+      window.umami.track(name, params || {});
+    }
     if (window.gtag) window.gtag('event', name, params || {});
   }
 
@@ -30,8 +50,8 @@
     const banner = document.createElement('div');
     banner.className = 'cookie-banner';
     banner.innerHTML =
-      '<p>Wij gebruiken Google Analytics om te zien welke onderdelen van de site nuttig zijn. ' +
-      'Zonder jouw akkoord meten we niets. <a href="privacybeleid.html">Privacybeleid</a></p>' +
+      '<p>We tellen bezoeken anoniem en zonder cookies. Google Analytics gebruiken we alleen met jouw akkoord, ' +
+      'om te zien welke onderdelen van de site nuttig zijn. <a href="privacybeleid.html">Privacybeleid</a></p>' +
       '<div class="cookie-banner-actions">' +
       '<button type="button" class="cookie-no">Weigeren</button>' +
       '<button type="button" class="cookie-yes">Akkoord</button>' +
@@ -48,6 +68,8 @@
       banner.remove();
     });
   }
+
+  loadUmami();
 
   const choice = readChoice();
   if (choice === 'yes') loadGoogleAnalytics();
