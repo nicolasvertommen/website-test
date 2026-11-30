@@ -2936,6 +2936,13 @@ body.map-open .nchat-panel {
   display: none;
 }
 
+/* Chatknop boven de cookiebanner houden op smalle schermen */
+@media (max-width: 768px) {
+  body.cookie-open .nchat {
+    bottom: calc(var(--cookie-banner-h, 0px) + 28px);
+  }
+}
+
 .cookie-banner {
   position: fixed;
   left: 16px;

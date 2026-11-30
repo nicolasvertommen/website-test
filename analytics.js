@@ -18,6 +18,23 @@
     document.head.appendChild(s);
   }
 
+  // Instantly (bezoekersidentificatie via r2.leadsy.ai): enkel na akkoord.
+  function loadInstantly() {
+    if (document.getElementById('vtag-ai-js')) return;
+    const s = document.createElement('script');
+    s.id = 'vtag-ai-js';
+    s.async = true;
+    s.src = 'https://r2.leadsy.ai/tag.js';
+    s.setAttribute('data-pid', '1mR2xqMDkzLLijSLS');
+    s.setAttribute('data-version', '062024');
+    document.body.appendChild(s);
+  }
+
+  function loadConsentedTools() {
+    loadGoogleAnalytics();
+    loadInstantly();
+  }
+
   function loadGoogleAnalytics() {
     if (window.gtag) return;
     const s = document.createElement('script');
@@ -50,29 +67,43 @@
     const banner = document.createElement('div');
     banner.className = 'cookie-banner';
     banner.innerHTML =
-      '<p>We tellen bezoeken anoniem en zonder cookies. Google Analytics gebruiken we alleen met jouw akkoord, ' +
-      'om te zien welke onderdelen van de site nuttig zijn. <a href="privacybeleid.html">Privacybeleid</a></p>' +
+      '<p>We tellen bezoeken anoniem en zonder cookies. Met jouw akkoord gebruiken we ook Google Analytics, ' +
+      'om te zien welke onderdelen van de site nuttig zijn, en Instantly, om te zien welke bedrijven onze site bezoeken. ' +
+      '<a href="privacybeleid.html">Privacybeleid</a></p>' +
       '<div class="cookie-banner-actions">' +
       '<button type="button" class="cookie-no">Weigeren</button>' +
       '<button type="button" class="cookie-yes">Akkoord</button>' +
       '</div>';
     document.body.appendChild(banner);
 
+    // Houd de chatknop boven de banner zolang die zichtbaar is.
+    const setBannerHeight = () => {
+      document.documentElement.style.setProperty('--cookie-banner-h', banner.offsetHeight + 'px');
+    };
+    setBannerHeight();
+    document.body.classList.add('cookie-open');
+    window.addEventListener('resize', setBannerHeight);
+    const closeBanner = () => {
+      banner.remove();
+      document.body.classList.remove('cookie-open');
+      window.removeEventListener('resize', setBannerHeight);
+    };
+
     banner.querySelector('.cookie-yes').addEventListener('click', () => {
       saveChoice('yes');
-      loadGoogleAnalytics();
-      banner.remove();
+      loadConsentedTools();
+      closeBanner();
     });
     banner.querySelector('.cookie-no').addEventListener('click', () => {
       saveChoice('no');
-      banner.remove();
+      closeBanner();
     });
   }
 
   loadUmami();
 
   const choice = readChoice();
-  if (choice === 'yes') loadGoogleAnalytics();
+  if (choice === 'yes') loadConsentedTools();
   if (choice !== 'yes' && choice !== 'no') showBanner();
 
   document.addEventListener('click', (e) => {
