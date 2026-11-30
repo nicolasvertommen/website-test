@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://nerocharge.be/hotel.html">
+  <title>Powerbankstation voor hotels — Nero Charge</title>
+  <meta name="description" content="Een Nero-powerbankstation in je hotellobby: gasten huren zelf een opgeladen powerbank, jij investeert niets en je receptie heeft er geen werk aan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Powerbankstation voor hotels — Nero Charge">
+  <meta property="og:description" content="Een Nero-powerbankstation in je hotellobby: gasten huren zelf een opgeladen powerbank, jij investeert niets en je receptie heeft er geen werk aan.">
+  <meta property="og:image" content="https://nerocharge.be/images/NERO indoor powerbankstation met 24 slots.png">
+  <meta property="og:url" content="https://nerocharge.be/hotel.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="images/logo.png.png">
+  <link rel="apple-touch-icon" href="images/logo.png.png">
+  <style>
+    .fest-hero {
+      padding: 160px 24px 80px;
+      background: var(--gray-50, #f8f9fa);
+    }
+    .fest-hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .fest-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+    .fest-hero h1 {
+      font-size: 2.8rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--gray-900, #111);
+      margin-bottom: 20px;
+    }
+    .fest-hero p {
+      font-size: 1.1rem;
+      color: var(--gray-600, #555);
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .fest-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .fest-chip {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gray-700, #444);
+      background: var(--white);
+      border: 1px solid rgba(0,0,0,0.08);
+      padding: 8px 14px;
+      border-radius: 100px;
+    }
+    .fest-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .fest-hero-img {
+      width: 100%;
+      max-height: 480px;
+      object-fit: contain;
+    }
+    .fest-section {
+      padding: 96px 24px;
+    }
+    .fest-section.alt {
+      background: var(--gray-50, #f8f9fa);
+    }
+    .fest-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .fest-section h2 {
+      font-size: 2.2rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--gray-900, #111);
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .fest-lead {
+      font-size: 1.05rem;
+      color: var(--gray-600, #555);
+      line-height: 1.7;
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 48px;
+    }
+    .fest-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .fest-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid rgba(0,0,0,0.04);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+    .fest-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gray-900, #111);
+      margin-bottom: 10px;
+    }
+    .fest-card p {
+      font-size: 0.92rem;
+      color: var(--gray-600, #555);
+      line-height: 1.6;
+    }
+    .fest-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .fest-step {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+    .fest-step-num {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .fest-step h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gray-900, #111);
+      margin: 8px 0 10px;
+    }
+    .fest-step p {
+      font-size: 0.92rem;
+      color: var(--gray-600, #555);
+      line-height: 1.6;
+    }
+    .fest-product {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .fest-product img {
+      width: 100%;
+      max-height: 460px;
+      object-fit: contain;
+    }
+    .fest-product h2 {
+      text-align: left;
+    }
+    .fest-product ul {
+      list-style: none;
+      margin: 24px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+    .fest-product li {
+      font-size: 0.98rem;
+      color: var(--gray-700, #444);
+      padding-left: 24px;
+      position: relative;
+      line-height: 1.6;
+    }
+    .fest-product li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gradient);
+    }
+    .fest-cta {
+      background: linear-gradient(135deg, rgba(0,232,123,0.12), rgba(0,201,255,0.12));
+      border-radius: var(--radius-xl);
+      padding: 56px 40px;
+      text-align: center;
+    }
+    .fest-cta h2 {
+      margin-bottom: 14px;
+    }
+    .fest-cta p {
+      font-size: 1rem;
+      color: var(--gray-700, #444);
+      line-height: 1.7;
+      max-width: 560px;
+      margin: 0 auto 28px;
+    }
+    .fest-btn {
+      display: inline-block;
+      background: var(--black);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+    }
+    .fest-btn-outline {
+      display: inline-block;
+      color: var(--gray-900, #111);
+      padding: 14px 24px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid rgba(0,0,0,0.15);
+    }
+    @media (max-width: 1024px) {
+      .fest-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 768px) {
+      .fest-hero {
+        padding: 120px 16px 56px;
+      }
+      .fest-hero-inner,
+      .fest-product {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .fest-hero h1 {
+        font-size: 2rem;
+      }
+      .fest-section {
+        padding: 64px 16px;
+      }
+      .fest-section h2 {
+        font-size: 1.7rem;
+      }
+      .fest-steps {
+        grid-template-columns: 1fr;
+      }
+      .fest-cta {
+        padding: 40px 20px;
+      }
+    }
+    @media (max-width: 600px) {
+      .fest-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .st-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .st-card {
+      background: var(--white);
+      border-radius: var(--radius-md, 16px);
+      padding: 20px 22px;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    .st-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gray-900, #111);
+      margin-bottom: 4px;
+    }
+    .st-card p {
+      font-size: 0.88rem;
+      color: var(--gray-600, #555);
+      margin-bottom: 10px;
+    }
+    .st-card a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gray-900, #111);
+      text-decoration: none;
+    }
+    .st-sub {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--gray-900, #111);
+      margin: 40px 0 16px;
+    }
+    .st-note {
+      font-size: 0.9rem;
+      color: var(--gray-500, #777);
+      text-align: center;
+      margin-top: 28px;
+    }
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+    .faq-list details {
+      background: var(--white);
+      border-radius: var(--radius-md, 16px);
+      border: 1px solid rgba(0,0,0,0.06);
+      padding: 18px 22px;
+    }
+    .faq-list summary {
+      font-weight: 700;
+      color: var(--gray-900, #111);
+      cursor: pointer;
+    }
+    .faq-list details p {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      color: var(--gray-600, #555);
+      line-height: 1.65;
+    }
+    .ref-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    @media (max-width: 1024px) {
+      .st-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .st-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Powerbankstations voor hotels",
+    "serviceType": "Powerbank verhuur",
+    "provider": {
+      "@type": "Organization",
+      "name": "Nero Charge",
+      "url": "https://nerocharge.be/",
+      "logo": "https://nerocharge.be/images/logo.png.png"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "België"
+    },
+    "description": "Powerbankstations voor hotellobby's. Gratis plaatsing voor het hotel; gasten betalen per gebruik.",
+    "url": "https://nerocharge.be/hotel.html"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://nerocharge.be/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hotels",
+        "item": "https://nerocharge.be/hotel.html"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png.png" alt="Nero Charge logo" class="logo-img">
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#how-it-works">Hoe het werkt</a>
+        <a href="index.html#product">Product</a>
+        <a href="index.html#benefits">Voordelen</a>
+        <a href="index.html#testimonials">Klanten</a>
+        <a href="index.html#modellen">Modellen</a>
+        <a href="blog/">Blog</a>
+      </div>
+      <div class="nav-actions">
+        <a href="partner.html" class="btn btn-primary btn-sm">Word partner</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="fest-hero">
+    <div class="fest-hero-inner">
+      <div>
+        <span class="fest-tag">Voor hotels</span>
+        <h1>Powerbanks voor je hotelgasten.</h1>
+        <p>Gasten die de stad intrekken, willen een volle telefoon voor kaarten, tickets en foto's. Met een Nero-station in de lobby huren ze zelf een powerbank, zonder dat je receptie er werk aan heeft.</p>
+        <div class="fest-chips">
+          <span class="fest-chip">€0 investering</span>
+          <span class="fest-chip">Geen werk voor de receptie</span>
+          <span class="fest-chip">Terugbrengen in de hele stad</span>
+        </div>
+        <div class="fest-actions">
+          <a href="#" data-open-partner class="fest-btn">Vraag een gratis station aan →</a>
+          <a href="#modellen" class="fest-btn-outline">Bekijk de stations</a>
+        </div>
+      </div>
+      <img class="fest-hero-img" src="images/NERO indoor powerbankstation met 24 slots.png" alt="NERO indoor powerbankstation met 24 slots">
+    </div>
+  </section>
+
+  <!-- WAAROM -->
+  <section class="fest-section alt">
+    <div class="fest-inner">
+      <h2>Waarom Nero in je hotel?</h2>
+      <p class="fest-lead">Een lege telefoon is voor reizigers meer dan een ongemak: ze hebben hem nodig om de weg te vinden, te betalen en hun boekingen te tonen.</p>
+      <div class="fest-grid">
+        <div class="fest-card">
+          <h3>Extra service voor je gasten</h3>
+          <p>Gasten nemen een opgeladen powerbank mee de stad in, en hoeven geen kabel of adapter te lenen aan de balie.</p>
+        </div>
+        <div class="fest-card">
+          <h3>€0 investering</h3>
+          <p>Geen aankoopprijs en geen installatiekosten. De gast die een powerbank huurt, betaalt voor het gebruik.</p>
+        </div>
+        <div class="fest-card">
+          <h3>Geen werk voor je team</h3>
+          <p>Gasten huren en betalen zelf aan het station. Wij zorgen voor de plaatsing, het onderhoud en de support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFERENTIES -->
+  <section class="fest-section">
+    <div class="fest-inner">
+      <h2>Al in gebruik in hotels</h2>
+      <p class="fest-lead">Gasten kunnen hun powerbank onderweg inleveren bij eender welk Nero-station in het netwerk, en dat zijn er al meer dan 40.</p>
+      <div class="ref-list">
+        <span class="fest-chip">A-Stay Hotel</span>
+        <span class="fest-chip">Via Antwerp</span>
+        <span class="fest-chip">Radisson Blu Brugge</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODELLEN -->
+  <section class="fest-section alt" id="modellen">
+    <div class="fest-inner fest-product">
+      <img src="images/NERO indoor powerbankstation met 24 slots.png" alt="NERO indoor powerbankstation met 24 slots">
+      <div>
+        <span class="fest-tag">De stations</span>
+        <h2>Een station voor de lobby of de bar</h2>
+        <p class="fest-lead" style="text-align:left; margin: 0;">We kiezen samen het model dat past bij je ruimte en het aantal gasten.</p>
+        <ul>
+          <li>Indoor station met 24 powerbanks, vrijstaand, voor de lobby</li>
+          <li>Compact station met 8 slots en scherm, voor de bar of de receptie</li>
+          <li>Contactloos betalen, USB-C- en Lightning-kabel ingebouwd</li>
+          <li>Terugbrengen bij elk Nero-station in het netwerk</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="fest-section">
+    <div class="fest-inner">
+      <div class="fest-cta">
+        <h2>Een gratis station voor je hotel?</h2>
+        <p>Vul het formulier in en we nemen contact op om de plaatsing te bespreken: welk model, waar in het hotel en wat het je gasten oplevert.</p>
+        <a href="#" data-open-partner class="fest-btn">Vraag een gratis station aan →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png.png" alt="Nero Charge logo" class="logo-img footer-logo-img">
+          </a>
+          <p class="footer-desc">Het snelst groeiende powerbank oplaadnetwerk van Europa.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="index.html#how-it-works">Hoe het werkt</a>
+            <a href="index.html#product">Functies</a>
+            <a href="index.html#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <h5>Bedrijf</h5>
+            <a href="#">Over ons</a>
+            <a href="#">Vacatures</a>
+            <a href="pers.html">Pers</a>
+          </div>
+          <div class="footer-col">
+            <h5>Locaties &amp; sectoren</h5>
+            <a href="powerbank-huren-antwerpen.html">Powerbank huren in Antwerpen</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="sportclub.html">Sportclubs</a>
+            <a href="kantoor.html">Kantoren</a>
+            <a href="festival.html">Festivals</a>
+            <a href="concertzaal.html">Concertzalen</a>
+          </div>
+          <div class="footer-col">
+            <h5>Locaties &amp; sectoren</h5>
+            <a href="powerbank-huren-antwerpen.html">Powerbank huren in Antwerpen</a>
+            <a href="hotel.html">Hotels</a>
+            <a href="sportclub.html">Sportclubs</a>
+            <a href="kantoor.html">Kantoren</a>
+            <a href="festival.html">Festivals</a>
+            <a href="concertzaal.html">Concertzalen</a>
+          </div>
+          <div class="footer-col">
+            <h5>Partners</h5>
+            <a href="partner.html">Word een partner</a>
+            <a href="mailto:nerocharge@outlook.com">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nero. Alle rechten voorbehouden.</p>
+        <div class="footer-legal">
+          <a href="privacybeleid.html">Privacy</a>
+          <a href="algemene-voorwaarden.html">Algemene voorwaarden</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PARTNER MODAL -->
+  <div class="modal-overlay" id="partnerModal">
+    <div class="modal modal-partner">
+      <div class="modal-header">
+        <div>
+          <h3>Word partner</h3>
+          <p class="modal-subtitle">Ontvang een gratis Nero-laadstation voor je hotel.</p>
+        </div>
+        <button class="modal-close" data-close-modal aria-label="Close">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form class="partner-form" id="partnerForm">
+        <div class="partner-step" data-step="1">
+          <p class="partner-step-label">Stap 1 van 2 · Over je zaak</p>
+          <div class="form-group">
+            <label for="venueName">Naam van je hotel</label>
+            <input type="text" id="venueName" name="venueName" placeholder="bv. Hotel Centraal" required>
+          </div>
+          <div class="form-group">
+            <label for="venueType">Type locatie</label>
+            <select id="venueType" name="venueType" required>
+              <option value="" disabled>Selecteer type...</option>
+              <option value="festival">Festival / Evenement</option>
+              <option value="bar">Bar / Restaurant</option>
+              <option value="club">Nachtclub</option>
+              <option value="hotel" selected>Hotel / Hostel</option>
+              <option value="coworking">Coworking / Kantoor</option>
+              <option value="retail">Winkel / Retail</option>
+              <option value="beach">Beachclub / Terras</option>
+              <option value="culture">Theater / Cultuur</option>
+              <option value="other">Andere</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="venueLocation">Locatie / Stad <span style="font-weight:400;color:var(--gray-500)">(optioneel)</span></label>
+            <input type="text" id="venueLocation" name="venueLocation" placeholder="bv. Brussel, België">
+          </div>
+          <button type="button" class="btn btn-primary btn-lg btn-full" data-next-step>Volgende <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+        <div class="partner-step" data-step="2" hidden>
+          <p class="partner-step-label">Stap 2 van 2 · Jouw gegevens</p>
+          <div class="form-group">
+              <label for="contactPerson">Contactpersoon</label>
+              <input type="text" id="contactPerson" name="contactPerson" placeholder="Volledige naam" required>
+            </div>
+          <div class="form-group">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="contactEmail" placeholder="jij@bedrijf.be" required>
+          </div>
+          <div class="form-group">
+              <label for="contactPhone">Telefoonnummer <span style="font-weight:400;color:var(--gray-500)">(optioneel)</span></label>
+              <input type="tel" id="contactPhone" name="contactPhone" placeholder="+32 ...">
+            </div>
+          <div class="partner-step-actions">
+            <button type="button" class="partner-back" data-prev-step>← Terug</button>
+            <button type="submit" class="btn btn-primary btn-lg btn-full">
+            Aanvraag indienen
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          </div>
+          <p class="partner-trust">Vrijblijvend · gratis plaatsing · we nemen binnen 24 uur contact op</p>
+        </div>
+      </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <div class="success-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" fill="rgba(0,232,123,0.1)"/><path d="M16 24l6 6 10-12" stroke="#00e87b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Aanvraag ontvangen!</h3>
+          <p>Bedankt voor je interesse. Ons partnershipsteam neemt binnen 24 uur contact met je op.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script src="analytics.js" defer></script>
+  <script src="chat-widget.js" defer></script>
+  <!-- Instantly Analytics & CRM -->
+  <script id="vtag-ai-js" async src="https://r2.leadsy.ai/tag.js" data-pid="1mR2xqMDkzLLijSLS" data-version="062024"></script>
+</body>
+</html>

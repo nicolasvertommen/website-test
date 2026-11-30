@@ -311,6 +311,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // nerocharge.be/#kaart opent de stationskaart meteen (voor links, stickers en QR-codes)
+  if (mapModal && location.hash === '#kaart') {
+    openModal(mapModal);
+  }
+
   document.querySelectorAll('[data-close-modal]').forEach(btn => {
     btn.addEventListener('click', () => {
       const overlay = btn.closest('.modal-overlay');
