@@ -361,7 +361,6 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'meahotel',        name: 'Via Antwerp',         lat: 51.2093194, lng: 4.4301518, address: 'Plantin en Moretuslei 136, 2018 Antwerpen' },
     { id: 'theater',         name: 'Theater Elckerlyck',  lat: 51.2142602, lng: 4.4129967, address: 'Frankrijklei 85/87, 2000 Antwerpen' },
     { id: 'littlethai',      name: 'Little Thai By Sanito', lat: 51.2051699, lng: 4.3884462, address: 'Bolivarplaats 2, 2000 Antwerpen' },
-    { id: 'denecho',         name: 'Den Echo',            lat: 51.2210407, lng: 4.4007469, address: 'Grote Markt 42, 2000 Antwerpen' },
     { id: 'vitrine',         name: 'Vitrine',             lat: 51.2101148, lng: 4.3969476, address: 'Marnixplaats 14, 2000 Antwerpen' },
     { id: 'cafezurich',      name: 'Cafe Zurich',         lat: 51.2105633, lng: 4.3920171, address: 'Verlatstraat 2, 2000 Antwerpen' },
     { id: 'shilling',        name: 'Brasserie Shilling',  lat: 51.2099834, lng: 4.3939946, address: 'Graaf van Egmontstraat 60, 2000 Antwerpen' },
