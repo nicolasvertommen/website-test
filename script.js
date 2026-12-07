@@ -343,7 +343,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const venues = [
     { id: 'berlin',   name: 'Berlin Antwerp',    lat: 51.2156089, lng: 4.4023315, address: 'Kleine Markt 1, 2000 Antwerpen' },
     { id: 'tabanco',  name: 'Tabanco',            lat: 51.2126684, lng: 4.3924124, address: 'Scheldestraat 36, 2000 Antwerpen' },
-    { id: 'cantine',  name: 'Cantine Antwerp',    lat: 51.2110738, lng: 4.3963180, address: 'Scheldestraat 77, 2000 Antwerpen' },
 { id: 'zorro',    name: 'Bar Zorro',           lat: 51.2211635, lng: 4.4041597, address: 'Hendrik Conscienceplein 5, 2000 Antwerpen' },
     { id: 'cordobar',        name: 'Cordobar',           lat: 51.2111453, lng: 4.3964871, address: 'Volkstraat 25, 2000 Antwerpen' },
     { id: 'fidele',          name: 'Fidele',             lat: 51.2107816, lng: 4.3898720, address: 'Wapenstraat 18, 2000 Antwerpen' },
@@ -381,6 +380,32 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'bowlingplanet',   name: 'Bowlingplanet',       lat: 51.3005472, lng: 4.4085373, address: 'Slijkweg 5, 2180 Antwerpen' },
     { id: 'put19',           name: 'Put 19',             lat: 51.3522783, lng: 3.3046392, address: 'Sparrendreef 74, 8300 Knokke-Heist' },
     { id: 'oosthoek',        name: 'Brasserie Den Oosthoek', lat: 51.3488215, lng: 3.3278493, address: 'Oosthoekplein 25, 8300 Knokke-Heist' },
+    { id: 'tvervolg',        name: '\'t Vervolg', lat: 51.2208206, lng: 4.4028663, address: 'Melkmarkt 9, 2000 Antwerpen' },
+    { id: 'barbardot',       name: 'Bar Bardot', lat: 51.2189683, lng: 4.4009761, address: 'Groenplaats 3, 2000 Antwerpen' },
+    { id: 'beerschot',       name: 'Olympisch Stadion (Beerschot)', lat: 51.1843338, lng: 4.3823455, address: 'Atletenstraat 80, 2020 Antwerpen' },
+    { id: 'cafedeprof',      name: 'Café De Prof', lat: 51.2236347, lng: 4.4115573, address: 'Vekestraat 51, 2000 Antwerpen' },
+    { id: 'destudio',        name: 'De Studio', lat: 51.2133012, lng: 4.4041822, address: 'Maarschalk Gérardstraat 4, 2000 Antwerpen' },
+    { id: 'fitnessedge',     name: 'Fitness Edge', lat: 51.2249133, lng: 4.4063727, address: 'Klapdorp 70A, 2000 Antwerpen' },
+    { id: 'funhouse',        name: 'Funhouse Antwerpen', lat: 51.2191285, lng: 4.3992958, address: 'Reyndersstraat 20, 2000 Antwerpen' },
+    { id: 'pamela',          name: 'Pamela', lat: 51.2034330, lng: 4.3914607, address: 'Jan van Beersstraat 1, 2018 Antwerpen' },
+    { id: 'thebistro',       name: 'The Bistro', lat: 51.2176358, lng: 4.4092542, address: 'Wapper 1, 2000 Antwerpen' },
+    { id: 'tram3',           name: 'Tram 3', lat: 51.2198192, lng: 4.4001099, address: 'Oude Koornmarkt 38, 2000 Antwerpen' },
+    { id: 'yust',            name: 'Yust Antwerp', lat: 51.1990999, lng: 4.4166240, address: 'Coveliersstraat 6, 2600 Antwerpen' },
+    { id: 'vogelenzang',     name: 'De Vogelenzang', lat: 51.2405923, lng: 4.5383625, address: 'Wijnegemsteenweg 193, 2970 Schilde' },
+    { id: 'roodeleeuw',      name: 'Roode Leeuw', lat: 51.2901238, lng: 4.4911998, address: 'Bredabaan 262, 2930 Brasschaat' },
+    { id: 'winterdorpwijnegem', name: 'Winterdorp Wijnegem', lat: 51.2027233, lng: 4.5130526, address: 'Brieleke 18, 2160 Wommelgem' },
+    { id: 'moktdamee',       name: 'Moktdamee', lat: 51.1619289, lng: 4.9911095, address: 'Markt 33, 2440 Geel' },
+    { id: 'helios',          name: 'Helios Bowling', lat: 51.1811177, lng: 5.2018658, address: 'Gerheide 48, 2490 Balen' },
+    { id: 'tarzanjane',      name: 'Tarzan & Jane', lat: 51.0243521, lng: 5.3498625, address: 'Michel Scheperslaan 183, 3550 Heusden-Zolder' },
+    { id: 'lemonbar',        name: 'Lemon Bar', lat: 51.0021133, lng: 3.8826291, address: 'Stationsplein 7, 9230 Wetteren' },
+    { id: 'winterdorpdendermonde', name: 'Winterdorp Dendermonde', lat: 51.0257107, lng: 4.1013377, address: 'Parking De Kazerne, 9200 Dendermonde' },
+    { id: 'winston',         name: 'Winston 3', lat: 50.7426045, lng: 3.6011975, address: 'Winston Churchillplein 1, 9600 Ronse' },
+    { id: 'avelgem',         name: 'Brasserie Avelgem', lat: 50.7755958, lng: 3.4468020, address: 'Kerkstraat 13, 8580 Avelgem' },
+    { id: 'ladresse',        name: 'L\'Adresse', lat: 51.3182779, lng: 3.1372447, address: 'Zeedijk 206, 8370 Blankenberge' },
+    { id: 'alize',           name: 'Hotel Alizé Mouscron', lat: 50.7427889, lng: 3.2150910, address: 'Passage Saint-Pierre 34, 7700 Mouscron' },
+    { id: 'horizon',         name: 'Hotel Horizon', lat: 50.6594278, lng: 3.8628965, address: 'Avenue des Artisans 1, 7822 Ghislenghien' },
+    { id: 'casteau',         name: 'Casteau Resort Mons-Soignies', lat: 50.5092492, lng: 4.0026902, address: 'Chaussée de Bruxelles 38, 7061 Casteau' },
+    { id: 'belgofrit',       name: 'Belgofrit', lat: 50.2489647, lng: 5.7376448, address: 'Baraque de Fraiture 11, 6690 Vielsalm' },
   ];
 
   let leafletMap = null;
@@ -568,10 +593,12 @@ document.addEventListener('DOMContentLoaded', () => {
   if (nearBtn) nearBtn.addEventListener('click', locateUser);
 
   const venueCategory = {
-    radisson: 'hotel', astay: 'hotel',
+    radisson: 'hotel', astay: 'hotel', meahotel: 'hotel', alize: 'hotel', horizon: 'hotel', casteau: 'hotel', yust: 'hotel',
     zerolatency: 'leisure', zerolatencygent: 'leisure', bowlingstones: 'leisure', bowlingplanet: 'leisure',
     dragons: 'leisure', pixels: 'leisure', leienpaleis: 'leisure', capital: 'leisure', boeckenberg: 'leisure',
     theater: 'leisure', athena: 'leisure', elcitadel: 'leisure', hofvanreyen: 'leisure', ternesse: 'leisure',
+    beerschot: 'leisure', destudio: 'leisure', fitnessedge: 'leisure', funhouse: 'leisure', helios: 'leisure',
+    tarzanjane: 'leisure', moktdamee: 'leisure', winterdorpwijnegem: 'leisure', winterdorpdendermonde: 'leisure',
   };
   mapLocations.forEach(loc => {
     loc.dataset.cat = venueCategory[loc.dataset.venue] || 'horeca';
